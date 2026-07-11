@@ -1,0 +1,65 @@
+Privacy Policy
+
+Effective Date: July 11, 2026
+
+Welcome to XEON.
+
+This Privacy Policy explains what information XEON collects, how it is used, and how it is protected.
+
+1. Information We Process
+
+XEON may process the following information provided by Discord to operate its features:
+
+• User IDs
+• Server (Guild) IDs
+• Channel IDs
+• Role IDs
+• Message IDs
+• Command Interactions
+• Member Join and Leave Events
+• Presence Information (when required)
+• Message Content (only when required for bot features)
+
+2. Purpose of Processing
+
+The information is processed solely to provide bot functionality, including but not limited to:
+
+• Moderation
+• Anti-Spam
+• Anti-Link Protection
+• Anti-Nuke Protection
+• Welcome & Leave Messages
+• Ticket System
+• Logging
+• Reaction Roles
+• Music Commands
+• Utility Commands
+• Server Configuration
+
+3. Data Storage
+
+XEON stores only the minimum data necessary for providing its services and server configuration.
+
+4. Data Sharing
+
+XEON does not sell, rent, or share user data with third parties.
+
+5. AI and Machine Learning
+
+XEON does not use message content or any collected data to train artificial intelligence or machine learning models.
+
+6. Data Removal
+
+Removing XEON from a Discord server will stop future processing for that server. Server administrators may request deletion of stored server configuration data.
+
+7. Security
+
+Reasonable measures are taken to protect stored information from unauthorized access.
+
+8. Changes
+
+This Privacy Policy may be updated at any time. Continued use of XEON indicates acceptance of any updates.
+
+9. Contact
+
+For support or privacy-related questions, please contact the XEON Development Team through the official support server.
